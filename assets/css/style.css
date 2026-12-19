@@ -201,3 +201,27 @@ form.brief textarea { min-height: 130px; resize: vertical; }
 .compare-tag--left { left: 16px; }
 .compare-tag--right { right: 16px; }
 @media (max-width: 760px) { .compare { aspect-ratio: 4 / 3; } }
+
+/* pricing, testimonials, faq */
+.price { font-family: 'Fredoka', 'DM Sans', sans-serif; font-size: 30px; font-weight: 600; color: var(--accent); line-height: 1.1; }
+.card p.price { color: var(--accent); font-size: 30px; }
+.price span { font-size: 16px; color: var(--muted); font-weight: 500; }
+.cta-price { font-size: 16px !important; opacity: .95; }
+.cta-price a { color: #fff; font-weight: 700; }
+.quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+.quote { margin: 0; background: #fff; border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; gap: 14px; border: 1px solid var(--line); }
+.quote .stars { margin: 0; color: #E0A526; letter-spacing: 2px; font-size: 18px; }
+.quote blockquote { margin: 0; font-size: 17px; line-height: 1.55; flex: 1; }
+.quote figcaption { display: flex; flex-direction: column; font-size: 15px; }
+.quote figcaption span { color: var(--muted); font-size: 14px; }
+.faq { display: flex; flex-direction: column; gap: 12px; max-width: 860px; }
+.faq-item { background: var(--paper); border-radius: 16px; padding: 4px 24px; }
+.faq-item summary { cursor: pointer; font-weight: 700; padding: 18px 28px 18px 0; list-style: none; position: relative; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: '+'; position: absolute; right: 0; top: 14px; font-size: 24px; color: var(--accent); }
+.faq-item[open] summary::after { content: '–'; }
+.faq-item p { margin: 0 0 18px; color: var(--muted); }
+.price-grid { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.quotes { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 700px) { .quotes { grid-template-columns: 1fr; } }
+.price span { display: block; margin-top: 6px; }
